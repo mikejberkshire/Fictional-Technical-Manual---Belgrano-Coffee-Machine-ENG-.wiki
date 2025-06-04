@@ -2,6 +2,8 @@
 **Model No: BES-240BA**  
 _Manufactured in Buenos Aires, Argentina_
 
+![A Espresso, Latte   Cappuccino Maker with a _Belgrano_ logo on the machine  Use a plain white background](https://github.com/user-attachments/assets/1c830d74-55f0-473e-bde1-0d0cde940f75)
+
 ---
 
 ## Introduction
