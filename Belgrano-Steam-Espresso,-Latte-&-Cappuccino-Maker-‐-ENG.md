@@ -83,7 +83,7 @@ Inspired by Argentine independence hero **Manuel Belgrano**, this espresso machi
 
 ---
 
-## How to Make Espresso
+## How to Make Espressos
 
 1. Fill the water tank.  
 2. Insert the desired filter basket into portafilter.  
@@ -94,7 +94,7 @@ Inspired by Argentine independence hero **Manuel Belgrano**, this espresso machi
 
 ---
 
-## How to Make Latte or Cappuccino
+## How to Make Lattes or Cappuccinos
 
 1. Prepare espresso as above.  
 2. Fill the frothing jug with cold milk.  
